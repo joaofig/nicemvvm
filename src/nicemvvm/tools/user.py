@@ -59,8 +59,8 @@ def get_user_name() -> str:
 
 def get_user_role() -> str:
     if app.is_started:
-        return app.storage.user.get("user_role", "User")
-    return "User"
+        return app.storage.user.get("user_role", "Reader")
+    return "Reader"
 
 
 def is_user_readonly() -> bool:
